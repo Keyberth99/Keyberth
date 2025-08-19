@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotelero Pro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              light: '#60A5FA', // Tailwind sky-400
+              DEFAULT: '#3B82F6', // Tailwind sky-500
+              dark: '#1D4ED8',  // Tailwind sky-700
+            },
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* For webkit-based browsers (Chrome, Safari, Edge) */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px; 
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9; /* slate-100 */
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background-color: #94a3b8; /* slate-400 */
+      border-radius: 10px;
+      border: 2px solid #f1f5f9; /* slate-100, creates padding */
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background-color: #64748b; /* slate-500 */
+    }
+
+    /* For Firefox */
+    html {
+      scrollbar-width: thin;
+      scrollbar-color: #94a3b8 #f1f5f9; /* thumb track */
+    }
+
+    body {
+        font-family: 'Inter', sans-serif; /* A nice sans-serif font often used with Tailwind */
+    }
+    @supports (font-variation-settings: normal) {
+      body { 
+        font-family: 'Inter var', sans-serif;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://rsms.me/">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.6.2",
+    "@google/genai": "https://esm.sh/@google/genai@^1.4.0"
+  }
+}
+</script>
+</head>
+<body class="antialiased text-slate-800 bg-slate-100">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
